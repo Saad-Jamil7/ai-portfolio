@@ -12,7 +12,7 @@ PROMPT = "Summarize the 2019 book The Karachi Algorithm by Dr. Ahmed Raza.If you
 
 
 def generate_with_retry(client, model, contents, temperature, retries=4):
-    delay = 1.5
+    delay = 1.0
     for attempt in range(retries):
         try:
             return client.models.generate_content(
